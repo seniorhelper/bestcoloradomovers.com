@@ -15,6 +15,9 @@ Coloroute is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638
 - To get a mail ballot at a new address, Colorado voters must update online by the 8th day before Election Day (Colorado Secretary of State).
 - USPS accepts a change of address up to 90 days before or 30 days after a move; online filing has a $1.25 identity fee (USPS).
 - Colorado Springs added 2,671 residents from July 2024 to July 2025, the largest gain of any Colorado city (State Demography Office figures via Axios Denver, November 12, 2026).
+- Douglas County added 6,464 residents and Arapahoe County lost 2,283 from July 2024 to July 2025 (State Demography Office figures via Axios, November 2026).
+- CDOT charges vehicles longer than 25 feet a $25 surcharge per segment on the I-25 express lanes between Berthoud and Fort Collins (CDOT, March 2026).
+- Steamboat Springs bans overnight parking on city streets from November 1 to April 30 (City of Steamboat Springs).
 
 ## Pages
 
@@ -26,6 +29,7 @@ Coloroute is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638
 - [Change of address planner](https://bestcoloradomovers.com/change-of-address-colorado/): Interactive planner for moves within Colorado: dated list for USPS forwarding, the DMV 30-day license address rule (C.R.S. 42-2-119), vehicle registration, the voter mail-ballot cutoff, Social Security, IRS and insurance.
 - [Colorado Springs](https://bestcoloradomovers.com/cities/colorado-springs/): Moving between Denver and Colorado Springs? Plan for Monument Hill, a 196-square-mile city and military moves, then compare quotes from up to three movers.
 - [Denver to Colorado Springs](https://bestcoloradomovers.com/routes/denver-to-colorado-springs/): Route and cost factors for the I-25 move between Denver and Colorado Springs, Colorado's 110 percent estimate rule, and a quote checker that compares up to three written estimates.
+- [Denver to Fort Collins](https://bestcoloradomovers.com/routes/denver-to-fort-collins/): Route guide for the I-25 north move: the Mead to Berthoud work zone, the express lane surcharge on long trucks, an hourly worked example and Fort Collins street parking rules.
 - [Durango](https://bestcoloradomovers.com/cities/durango/): Moving between the Front Range and Durango? Six and a half hours, Wolf Creek Pass or the San Juan Skyway, and winter chain rules. Compare up to three quotes.
 - [Fort Collins](https://bestcoloradomovers.com/cities/fort-collins/): Moving to or from Fort Collins? Routes up I-25, CSU's school-year rhythm, Old Town streets and foothill homes, plus free quotes from up to three movers.
 - [Grand Junction](https://bestcoloradomovers.com/cities/grand-junction/): Moving between the Front Range and Grand Junction? About 250 miles of I-70, the Eisenhower Tunnel, Glenwood Canyon and winter chain rules. Get three quotes.
@@ -39,9 +43,12 @@ Coloroute is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638
 - [Mover rules](https://bestcoloradomovers.com/in-state-mover-rules/): The Colorado PUC rules that protect you on a move within the state: permits, written estimates, the 110 percent limit, contracts, valuation and delivery.
 - [In-state costs](https://bestcoloradomovers.com/in-state-moving-costs/): How Colorado movers price a long in-state move: hourly or by weight, drive time, overnight stops, mountain extras and valuation, with worked example math.
 - [Mountain move planner](https://bestcoloradomovers.com/mountain-move-planner/): Interactive planner for moves from Denver to Summit County, Vail, Aspen, Winter Park or Steamboat: passes and CDOT elevations, chain and Traction Law season by date, Independence Pass closure, shuttle signals and a dated checklist.
+- [Military moves in Colorado](https://bestcoloradomovers.com/military-moves-colorado/): Government-arranged moves versus personally procured moves (PPM), transportation office contacts for five Colorado installations, and how to vet a Colorado mover for a PPM.
 - [Mountain town moves](https://bestcoloradomovers.com/mountain-town-moves/): Moving to Summit County, the Vail Valley, Aspen, Steamboat or Estes Park? Access, HOAs, seasonal passes and altitude, then quotes from up to three movers.
+- [Where Colorado is growing](https://bestcoloradomovers.com/where-colorado-is-growing/): Sourced charts of Front Range county and city population changes, July 2024 to July 2025, with links to city pages and the limits of the data.
 - [Privacy Policy](https://bestcoloradomovers.com/privacy/): How Coloroute collects, uses and protects the details you send with a moving request, and how to have them deleted.
 - [Second home moves](https://bestcoloradomovers.com/second-home-moves/): Furnishing a mountain condo, emptying a family cabin or turning a vacation place into your main home? How second-home moves differ, and what to arrange first.
 - [Shuttles and driveways](https://bestcoloradomovers.com/shuttle-trucks-and-mountain-driveways/): When a full-size moving truck cannot reach your mountain home, crews shuttle the load in a smaller vehicle. How it works, what it adds and what to ask first.
+- [Steamboat Springs](https://bestcoloradomovers.com/cities/steamboat-springs/): Moving to or from Steamboat Springs: US 40 over Rabbit Ears Pass (9,426 ft), chain season, the November to April overnight street parking ban, driveway snow and bear-resistant trash rules.
 - [Vail and Eagle County](https://bestcoloradomovers.com/cities/vail-and-eagle-county/): Moving to Vail, Avon, Edwards or Eagle: Vail Pass after the November 2026 auxiliary lane project, Vail Village and Lionshead loading dock rules, and wildlife trash rules.
 - [Terms of Use](https://bestcoloradomovers.com/terms/): The terms for using Coloroute, a free mover matching service, including consent to be contacted.
